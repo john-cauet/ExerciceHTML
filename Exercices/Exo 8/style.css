@@ -23,7 +23,7 @@ em{
 article:last-child p{
     background-color: pink;
 }
-article:nth-child(3) h3{
+article:nth-of-type(2) h3{
     color: green;
     text-align: right;
     text-decoration: underline;
