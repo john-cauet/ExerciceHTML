@@ -4,3 +4,6 @@ li:nth-of-type(even){
 li:nth-of-type(even):hover{
     color: black;
 }
+li:nth-of-type(odd):hover{
+    color: blue;
+}
