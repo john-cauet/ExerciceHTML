@@ -1,0 +1,30 @@
+h1{
+    color: red;
+    text-align: center;
+    font-size: xx-large;
+}
+h3{
+  color: blue;
+  font-size: x-large;  
+}
+article:not(:last-child) p{
+    background-color: grey;
+}
+strong{
+    font-style: normal;
+    color: yellowgreen;
+}
+em{
+    font-style: normal;
+    text-decoration: underline;
+    font-size: large;
+    color: orange;
+}
+article:last-child p{
+    background-color: pink;
+}
+article:nth-child(3) h3{
+    color: green;
+    text-align: right;
+    text-decoration: underline;
+}

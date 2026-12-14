@@ -1,9 +1,9 @@
-li:nth-of-type(even){
+li:nth-child(even){
     color: blue;
 }
-li:nth-of-type(even):hover{
+ol:hover li:nth-child(even){
     color: black;
 }
-li:nth-of-type(odd):hover{
+ol:hover li:nth-child(odd){
     color: blue;
 }
