@@ -12,6 +12,9 @@ a{
 
 #contenu + div{
     text-align: right;
+}
+
+#contenu + div p{
     font-size: 2em;
 }
 
