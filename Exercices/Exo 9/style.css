@@ -1,0 +1,10 @@
+h1{
+    text-shadow: 2vh -2vh 0.5vh magenta;
+    
+}
+p:first-of-type{
+    box-shadow: 2vh 0vh 3vh red;
+}
+p:last-of-type{
+    box-shadow: -2vh 2vh 1vh greenyellow;
+}
