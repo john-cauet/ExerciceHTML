@@ -1,0 +1,14 @@
+body{
+    background-color: blueviolet;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+div{
+    width: 50vw;
+    height: 50vh;
+    background-color: cornflowerblue;
+    box-shadow: 2vh 2vh 5vh rgb(0,0,0,0.7),
+                -2vh -2vh 5vh white;
+}
