@@ -7,7 +7,7 @@ div{
 div:first-of-type{
     background: linear-gradient(to bottom left, red, green, blue);
 }
-div:last-of-type{
+div:nth-of-type(2){
     background: linear-gradient(-70deg, yellow, purple 25%);
 }
 p{
@@ -16,4 +16,13 @@ p{
     margin: 20px;
     border: 2px solid black;
     background: linear-gradient(rgb(255,255,255), rgb(0,0,0,0.5));
+}
+div:nth-of-type(3){
+    background: radial-gradient(lightblue, pink);
+}
+div:nth-of-type(4){
+    background: repeating-radial-gradient(10px, black, white);
+}
+div:nth-of-type(4):hover{
+    background: repeating-radial-gradient(10px,white , black);
 }
