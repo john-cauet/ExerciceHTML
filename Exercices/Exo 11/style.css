@@ -1,0 +1,13 @@
+table{
+    border-collapse: collapse;
+    border: 4px double blueviolet;
+}
+caption{
+    color: blueviolet;
+}
+th{
+    background-color: deepskyblue;
+}
+td,tr,th{
+    border: 2px solid black;
+}
