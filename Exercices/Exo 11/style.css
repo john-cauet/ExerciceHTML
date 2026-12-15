@@ -11,3 +11,6 @@ th{
 td,tr,th{
     border: 2px solid black;
 }
+thead{
+    font-weight: bold;
+}
