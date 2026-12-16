@@ -37,13 +37,36 @@
         </fieldset>
         <fieldset>
             <legend>Vous préférez:</legend>
-            <label><input type="checkbox" name="html" checked>Le HTML</label>
-            <label><input type="checkbox" name="css">Le CSS</label>
-            <label><input type="checkbox" name="js">Le JavaScript</label>
-            <label><input type="checkbox" name="none">Ne rien faire</label>
+            <label><input type="checkbox" name="html" value="html" checked>Le HTML</label>
+            <label><input type="checkbox" name="css" value="css">Le CSS</label>
+            <label><input type="checkbox" name="js" value="js">Le JavaScript</label>
+            <label><input type="checkbox" name="none" value="none">Ne rien faire</label>
         </fieldset>
-        
-        <input type="submit" value="Valider">
+        <fieldset>
+            <legend>Vous vous levez:</legend>
+            <label><input type="radio" name="matin">Le matin</label>
+            <label><input type="radio" name="midi">Le midi</label>
+            <label><input type="radio" name="soir">Le soir</label>
+            <label><input type="radio" name="retard">En retard !</label>
+        </fieldset>
+        <fieldset>
+            <legend>Fin du formulaire</legend>
+            <label>Vous en avez assez ?
+                <select name="" id="">
+                    <optgroup label="Team Pas encore">
+                        <option value="">J'en veux plus</option>
+                        <option value="">C'est super !</option>
+                    </optgroup>
+                    <optgroup label="Team Oula">
+                        <option value="">J'en ai marre</option>
+                        <option value="">Pitié !</option>
+                    </optgroup>
+                </select>
+            </label>
+        <button type="submit">Envoyer</button>
+        <button type="reset">Reset</button>
+        <!-- meilleure options pour les boutons -->
+        </fieldset>
     </form>
 </body>
 </html>
