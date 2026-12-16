@@ -37,10 +37,10 @@
         </fieldset>
         <fieldset>
             <legend>Vous préférez:</legend>
-            <label><input type="checkbox" name="html" value="html" checked>Le HTML</label>
-            <label><input type="checkbox" name="css" value="css">Le CSS</label>
-            <label><input type="checkbox" name="js" value="js">Le JavaScript</label>
-            <label><input type="checkbox" name="none" value="none">Ne rien faire</label>
+            <label><input type="checkbox" name="like[]" value="html" checked>Le HTML</label>
+            <label><input type="checkbox" name="like[]" value="css">Le CSS</label>
+            <label><input type="checkbox" name="like[]" value="js">Le JavaScript</label>
+            <label><input type="checkbox" name="like[]" value="none">Ne rien faire</label>
         </fieldset>
         <fieldset>
             <legend>Vous vous levez:</legend>
@@ -52,20 +52,24 @@
         <fieldset>
             <legend>Fin du formulaire</legend>
             <label>Vous en avez assez ?
-                <select name="" id="">
+                <select name="team">
                     <optgroup label="Team Pas encore">
-                        <option value="">J'en veux plus</option>
-                        <option value="">C'est super !</option>
+                        <option value="1">J'en veux plus</option>
+                        <option value="2">C'est super !</option>
                     </optgroup>
                     <optgroup label="Team Oula">
-                        <option value="">J'en ai marre</option>
-                        <option value="">Pitié !</option>
+                        <option value="3">J'en ai marre</option>
+                        <option value="4">Pitié !</option>
                     </optgroup>
                 </select>
             </label>
-        <button type="submit">Envoyer</button>
-        <button type="reset">Reset</button>
+        <button type="submit" name="action" value="send">Envoyer</button>
+        <button type="reset" name="action" value="reset">Reset</button>
         <!-- meilleure options pour les boutons -->
+        </fieldset>
+        <fieldset>
+            <legend>Volume</legend>
+            <label><input type="range" name="volume" min="10" max="200" step="40" value="100">Volume</label>
         </fieldset>
     </form>
 </body>
