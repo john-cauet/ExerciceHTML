@@ -71,7 +71,7 @@ label{
     scroll-snap-type: x mandatory;
     scroll-behavior: smooth;
     width: 90vw;
-    margin: 10px auto;
+    margin: 0 auto;
     gap: 1px;
 }
 .carrousel img {
