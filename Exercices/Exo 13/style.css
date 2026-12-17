@@ -15,16 +15,10 @@ img[alt="logo"]{
 main{
     margin: 1vh auto;
 }
-header input{
-    width: 100%;
-    height: auto;
-}
 footer a{
     display: block;
     margin: 1vh auto;
     text-align: right;
-    text-decoration: underline;
-    color: black;
 }
 footer a:hover{
     color:green;
@@ -60,7 +54,7 @@ main img{
     border: 1px solid black;
     width: 40vh;
 }
-label{
+label, textarea{
     display: block;
 }
 
@@ -69,7 +63,7 @@ label{
     display: flex;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
-    scroll-behavior: smooth;
+    /* scroll-behavior: smooth; se renseigner */
     width: 90vw;
     margin: 0 auto;
     gap: 1px;
