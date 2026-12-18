@@ -8,7 +8,7 @@
     text-align: center;
 }
 /* partie 1*/
-/* .grid div:nth-of-type(1){
+.grid div:nth-of-type(1){
     background-color: rgb(100, 100, 255);
     grid-column: 2;
     grid-row: 2;
@@ -20,7 +20,7 @@
     background-color: rgb(100, 255, 100);
     grid-column: 1;
     grid-row: 2;
-} */
+}
 
 /* partie 2 */
 /* .grid div:nth-of-type(1){
@@ -37,7 +37,7 @@
     grid-row: 2 / 4;
 } */
 /* partie 3  */
-.grid div:nth-of-type(1){
+/* .grid div:nth-of-type(1){
     background-color: rgb(100, 100, 255);
     grid-column: 2;
     grid-row: 2;
@@ -51,4 +51,4 @@
     background-color: rgb(100, 255, 100);
     grid-column: 1;
     grid-row: 2 / 4;
-}
+} */

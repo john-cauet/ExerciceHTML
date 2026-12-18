@@ -1,0 +1,117 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template: 15% 70% 10% / repeat(3,1fr);
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: aliceblue;
+}
+div:not(form div), form{
+    border: 2px solid blue;
+    border-radius: 10px;
+}
+h1{
+    text-align: center;
+    background: linear-gradient(90deg, blue, rgb(110, 110, 255));
+    color: white;
+    margin: 0;
+    padding: 20px;
+    grid-area: 1 / span 3;
+}
+
+div:nth-of-type(1){
+    grid-area: 2 / span 2;
+    margin: 15px;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 15px;
+}
+
+p{
+    margin: 0;
+    padding: 12px 20px;
+    border-radius: 15px;
+}
+p:nth-of-type(odd){
+    grid-column: 1 / -1;
+    justify-self: start;
+}
+p:nth-of-type(even){
+    grid-column: 2;
+    background-color: lightgray;
+    justify-self: stretch;
+}
+p:nth-of-type(1){
+    grid-row: 1;
+}
+p:nth-of-type(2){
+    grid-row: 2;
+}
+p:nth-of-type(3){
+    grid-row: 3;
+}
+p:nth-of-type(4){
+    grid-row: 4;
+}
+p:nth-of-type(5){
+    grid-row: 5;
+}
+p:nth-of-type(6){
+    grid-row: 6;
+}
+
+div:nth-of-type(2){
+    grid-area: 2 / 3;
+    margin: auto 30%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+h2{
+    color: blue;
+    font-size: 1rem;
+}
+ul{
+    text-align: start;
+    justify-content: flex-start;
+    padding: 5%;
+}
+li{
+    list-style: none;
+    margin: 5%;
+}
+form{
+    margin: 5px 15px;
+    grid-area: 3 / span 2;
+    align-items: center;
+    display: flex;
+    gap: 20px;
+    padding: 5px;
+    padding-right: 10px;
+}
+label:nth-of-type(1){
+    flex-grow: 1;
+    display: flex;
+}
+input{
+    flex-grow: 1;
+    border: 1px solid blue;
+    border-radius: 5px;
+    padding: 7px;
+}
+form div{
+    font-size: 15px;
+    font-weight: bold;
+    color: blue;
+}
+button{
+    background-color: blue;
+    color: aliceblue;
+    font-size: 1.1em;
+    border: none;
+    font-weight: bold;
+    border-radius: 5px;
+    padding: 6px 20px;
+    cursor: pointer;
+}
