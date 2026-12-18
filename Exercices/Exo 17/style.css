@@ -1,0 +1,54 @@
+.grid{
+    border: 3px solid red;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(3, 50px);
+}
+.grid div{
+    text-align: center;
+}
+/* partie 1*/
+/* .grid div:nth-of-type(1){
+    background-color: rgb(100, 100, 255);
+    grid-column: 2;
+    grid-row: 2;
+}
+.grid div:nth-of-type(2){
+    background-color: rgb(255, 100, 100);
+}
+.grid div:nth-of-type(3){
+    background-color: rgb(100, 255, 100);
+    grid-column: 1;
+    grid-row: 2;
+} */
+
+/* partie 2 */
+/* .grid div:nth-of-type(1){
+    background-color: rgb(100, 100, 255);
+    grid-column: 3;
+    grid-row: 2;
+}
+.grid div:nth-of-type(2){
+    background-color: rgb(255, 100, 100);
+}
+.grid div:nth-of-type(3){
+    background-color: rgb(100, 255, 100);
+    grid-column: 1;
+    grid-row: 2 / 4;
+} */
+/* partie 3  */
+.grid div:nth-of-type(1){
+    background-color: rgb(100, 100, 255);
+    grid-column: 2;
+    grid-row: 2;
+}
+.grid div:nth-of-type(2){
+    background-color: rgb(255, 100, 100);
+    grid-column: 3;
+    grid-row: 1/4;
+}
+.grid div:nth-of-type(3){
+    background-color: rgb(100, 255, 100);
+    grid-column: 1;
+    grid-row: 2 / 4;
+}

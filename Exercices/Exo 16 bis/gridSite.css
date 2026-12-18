@@ -1,0 +1,32 @@
+body{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(5,1fr);
+}
+h1{
+    text-align: center;
+    grid-column: 2;
+    grid-row: 1;
+}
+nav{
+    grid-area: 2 / 2;
+}
+ul{
+    display: grid;
+    grid-template: 1fr / repeat(5,100px);
+}
+article:nth-of-type(1){
+    grid-column: 1 ;
+    grid-row: 3 / 5;
+}
+article:nth-of-type(2){
+    
+    grid-area: 3 / 2;
+}
+article:nth-of-type(3){
+    grid-column: 3 ;
+    grid-row: 3 / 5;
+}
+footer{
+    grid-area: 5 / 1;
+}
