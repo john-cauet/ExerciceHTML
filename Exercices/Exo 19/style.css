@@ -1,0 +1,99 @@
+:root {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text: #0f172a;
+  --accent: #2563eb;
+  --gap: 1rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.site-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1rem;
+  background: var(--surface);
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.container {
+  padding: 1rem;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 1.5rem;
+  margin-top: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--gap);
+}
+
+.card {
+  background: var(--surface);
+  padding: 1.25rem;
+  border-radius: 0.75rem;
+  border: 1px solid #e2e8f0;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+a{
+    color: var(--text);
+}
+/* À compléter : media queries */
+@media screen and (max-width: 956px) and (orientation: landscape) {
+    .nav {
+        flex-direction: row; /* Changement de l'orientation du menu de navigation pour économiser de la place sur mobile / tablette */
+        justify-content: space-evenly; /* espacement des différents rien pour plus de lisibilité */
+    }
+    .grid{
+        grid-template: repeat(2,1fr) / repeat(2,1fr); /* Mis en place d'un tableau 2x2 */
+    }
+}
+@media screen and (min-width: 956px) {
+    .site-header{
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    .nav {
+        justify-content: flex-end;
+        flex-direction: row; /* Changement de l'orientation du menu de navigation pour économiser de la place sur mobile / tablette */
+    }
+    .grid{
+        grid-template: 1fr / repeat(4,1fr); /* Mis en place d'un tableau 2x2 */
+    }
+}
+
+@media screen and (prefers-color-scheme: dark) {
+    :root { /* Mise en place d'un nouveau code couleur pour le thème sombre */
+    --bg: #0f172a;      
+    --surface: #1e293b; 
+    --text: #f8fafc;    
+    --border: #334155;  
+    --accent: #60a5fa;  
+  }
+
+}
