@@ -1,10 +1,15 @@
-body{
+main{
     margin: 0;
     padding: 0;
     display: grid;
     grid-template: 15% 70% 10% / repeat(3,1fr);
     font-family: Arial, Helvetica, sans-serif;
     background-color: aliceblue;
+}
+body{
+    
+    margin: 0;
+    padding: 0;
 }
 div:not(form div), form{
     border: 2px solid blue;
