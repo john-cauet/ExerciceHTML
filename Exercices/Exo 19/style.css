@@ -65,10 +65,15 @@ a{
 }
 /* À compléter : media queries */
 @media screen and (max-width: 956px) and (orientation: landscape) {
+    .site-header{
+        flex-direction: row;
+        justify-content: space-between;
+    }
     .nav {
         flex-direction: row; /* Changement de l'orientation du menu de navigation pour économiser de la place sur mobile / tablette */
-        justify-content: space-evenly; /* espacement des différents rien pour plus de lisibilité */
+        justify-content: space-between; /* espacement des différents rien pour plus de lisibilité */
     }
+    
     .grid{
         grid-template: repeat(2,1fr) / repeat(2,1fr); /* Mis en place d'un tableau 2x2 */
     }
