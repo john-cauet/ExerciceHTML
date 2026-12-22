@@ -1,0 +1,120 @@
+:root{
+    --fond: rgb(179, 211, 115);
+    --font: rgb(160, 99, 218);
+    --marge: 1vh;
+    --radius: 1vh;
+}
+* {
+    box-sizing: border-box;
+}
+footer, header, div, .head, article{
+    background-color: var(--fond);
+    color: var(--font);
+}
+body{
+    background-color: var(--font);
+    color: var(--font);
+    margin: 0;
+    a{
+        background-color: var(--font);
+        color: var(--fond);
+    }
+}
+header{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    background-color: var(--fond);
+    img{
+        display: flex;
+        align-self: center;
+    }
+}
+.head{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    align-self: center;
+    width: auto;
+    height: fit-content;
+    padding: var(--marge);
+    margin: var(--marge);
+    gap: var(--marge);
+    border-radius: var(--radius);
+    a{
+        justify-self: center;
+        width: fit-content;
+        padding: var(--marge);
+    }
+}
+main{
+    display: flex;
+    flex-direction: column;
+    margin: var(--marge);
+    section{
+        min-width: 0;
+        article{
+            margin: var(--marge);
+            margin-top: 0;
+            padding: 1rem;
+            border-radius: var(--radius);
+            div{
+                display: flex;
+                flex-direction: column;
+                img{
+                    margin: var(--marge);
+                }
+            }
+        }
+    }
+    > div{
+        display: flex;
+        flex-direction: column;
+        padding: 1rem;
+        border-radius: var(--radius);
+        img{
+            margin: var(--marge);
+        }
+    }
+}
+footer{
+    padding: var(--marge);
+    nav{
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        a{
+            padding: 1rem;
+            text-decoration: none;
+        }
+    }
+}
+@media screen and (min-width: 640px) {
+    .head{
+        grid-template-columns: 1fr;
+        align-self: auto;
+        width: auto;
+        gap: 0;
+        a{
+            width: auto;
+            padding: 0;
+        }
+    }
+    main{
+        margin-left: 1em;
+        margin-right: 1em;
+        gap: 1em;
+        flex-direction: row;
+    }
+}
+@media screen and (min-width: 1033px) {
+    main{
+        section{
+            article{
+                    div{
+                        flex-direction: row;
+                }
+            }
+        }
+    }
+}
