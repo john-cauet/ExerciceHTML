@@ -5,8 +5,12 @@
     --text: #1f2937;
     --demistackpx: 32px;
     --quartstackpx: 16px;
-
+    --frame: 1fr;
+    --align: center;
+    --bold: 700;
+    --douze: 12px;
 }
+
 body {
   margin: 0;
   font-family: system-ui, sans-serif;
@@ -37,7 +41,7 @@ a:focus-visible {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  align-items: center;
+  align-items: var(--align);
   gap: var(--quartstackpx);
   padding: var(--quartstackpx);
   background: var(--bg2);
@@ -45,7 +49,7 @@ a:focus-visible {
 
 .logo {
   font-size: 1.25rem;
-  font-weight: 700;
+  font-weight: var(--bold);
   color: var(--purple);
 }
 
@@ -60,8 +64,8 @@ a:focus-visible {
 .hero {
   margin: var(--quartstackpx);
   padding: var(--demistackpx) var(--quartstackpx);
-  border-radius: 12px;
-  text-align: center;
+  border-radius: var(--douze);
+  text-align: var(--align);
   background: var(--purple);
   color: var(--background);
 }
@@ -74,8 +78,8 @@ a:focus-visible {
 .button {
   display: inline-block;
   padding: 8px var(--quartstackpx);
-  border-radius: 12px;
-  font-weight: 700;
+  border-radius: var(--douze);
+  font-weight: var(--bold);
   background: var(--background);
   color: var(--purple);
 }
@@ -86,13 +90,13 @@ a:focus-visible {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(1, 1fr);
+  grid-template-columns: repeat(1, var(--frame));
   gap: var(--quartstackpx);
 }
 
 .card {
   padding: var(--quartstackpx);
-  border-radius: 12px;
+  border-radius: var(--douze);
   border-top: 6px solid var(--purple);
   background: var(--bg2);
 }
@@ -104,13 +108,13 @@ a:focus-visible {
 
 .footer {
   padding: var(--quartstackpx);
-  text-align: center;
+  text-align: var(--align);
   background: var(--bg2);
 }
 
 @media (min-width: 40em) {
   .grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(2, var(--frame));
   }
 
   .hero h1 {
@@ -133,7 +137,7 @@ a:focus-visible {
   }
 
   .grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, var(--frame));
     gap: var(--demistackpx);
   }
 }
