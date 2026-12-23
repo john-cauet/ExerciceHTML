@@ -62,10 +62,7 @@ article{
 .methodology-note{
     font-size: small;
     color: grey;
-    display: flex;
     text-align: center;
-    justify-content: center;
-    flex-wrap: wrap;
 }
 
 @media screen and (min-width: 768px ) {
