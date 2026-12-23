@@ -143,11 +143,10 @@ a:focus-visible {
 }
 
 @media screen and (prefers-color-scheme: dark) {
-    :root{
-        --background: #000000;
-        --bg2: #0c0c0c;
-        --purple: #6d28d9;
-        --text: #bdc5d1;
-    }
-    
+  :root{
+    --background: #000000;
+    --bg2: #0c0c0c;
+    --purple: #6d28d9;
+    --text: #bdc5d1;
+  }
 }

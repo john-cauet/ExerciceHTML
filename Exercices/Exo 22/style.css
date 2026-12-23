@@ -1,0 +1,103 @@
+:root{
+    --bg1: #ffffff;
+    --bg2: #f3f4f6;
+    --purple: #6b75ca;
+    --text: #1f2937;
+    --reap: repeat(2,1fr);
+    --Ssize: 0.5vh;
+    --Msize: 1vh;
+    --Lsize: 2vh;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: var(--bg1);
+    color: var(--text);
+}
+header{
+    background-color: var(--purple);
+    display: flex;
+    align-self: stretch;
+}
+h1{
+    margin: var(--Lsize) auto;
+}
+h2{
+    background-color: var(--purple);
+    display: flex;
+    width: fit-content;
+    margin:   var(--Lsize) auto;
+    padding: var(--Ssize);
+    border-radius: var(--Msize);
+}
+h3{
+    color: var(--purple);
+    text-align: center;
+}
+header p{
+    color: var(--bg1);
+    margin: var(--Lsize);
+}
+a{
+    color: var(--purple);
+}
+li{
+    margin: var(--Msize);
+    list-style: none;
+}
+#tableau{
+    display: grid;
+    grid-template: 1fr;
+    > article{
+        border: var(--Ssize) solid var(--purple);
+    }
+}
+article{
+    border-radius: var(--Lsize);
+        border: var(--Msize) solid var(--purple);
+        background-color: var(--bg2);
+        margin: var(--Msize);
+        padding: var(--Msize);
+}
+.methodology-note{
+    font-size: small;
+    color: grey;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+@media screen and (min-width: 768px ) {
+    #tableau{
+        grid-template: var(--reap) / var(--reap);
+    }
+    main{
+        > article{
+            display: flex;
+            justify-self: center;
+            flex-direction: column;
+            width: fit-content;
+            > h2{
+                border-radius: var(--Msize);
+                margin: auto;
+                height: fit-content;
+            }
+        }
+    }
+}
+
+@media screen and (min-width: 960px ) {
+    #tableau{
+        grid-template: 1fr / repeat(4,1fr);
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root{
+    --bg1: #000000;
+    --bg2: #0c0c0c;
+    --purple: #7181b4;
+    --text: #f3f3f3;
+  }
+}
